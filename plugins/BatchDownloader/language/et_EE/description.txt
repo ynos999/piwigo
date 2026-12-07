@@ -1,0 +1,1 @@
+Võimaldab kasutajatel alla laadida piltide partiisid ZIP failina. Kokkusobiv User Collections'iga.

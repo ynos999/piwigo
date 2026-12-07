@@ -1,0 +1,4 @@
+File automatically created from SVN or Git repository.
+
+URL: https://github.com/Piwigo/piwigo-autocomplete 
+Revision: c777845e38936e5ccad5210dde090ad3761200c0 (Tue Dec 21 14:50:04 2021 +0100)

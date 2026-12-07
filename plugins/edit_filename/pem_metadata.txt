@@ -1,0 +1,4 @@
+File automatically created from SVN or Git repository.
+
+URL: https://github.com/plegall/Piwigo-edit_filename 
+Revision: 7c57679b2e738777212c6bcc80b56e66dc006ab4 (Tue Oct 12 17:43:42 2021 +0200)

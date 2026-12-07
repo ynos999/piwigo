@@ -1,0 +1,4 @@
+File automatically created from SVN or Git repository.
+
+URL: https://github.com/jradwan/Piwigo-physical_photo_move 
+Revision: a985a8ac7735ce93f9d7ef4a8ccc3f7ade309c46 (Fri Jul 4 19:07:23 2025 -0400)

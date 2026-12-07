@@ -1,0 +1,4 @@
+File automatically created from SVN or Git repository.
+
+URL: https://gitlab.gravisdev.com/anonymous/piwigo/s3_media 
+Revision: af52d5174cb3f47e30cffe3d9a8fdc178d08003c (Wed Nov 11 00:45:52 2026 +0000)

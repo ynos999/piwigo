@@ -1,0 +1,131 @@
+/*
+ * Shared styling for the plugin's four admin tabs.
+ *
+ * The admin themes style .properties for a single centred column, which is
+ * wrong for every page here: these are wide, table-driven working screens.
+ * Rather than let each tab fight that on its own (which is how this started —
+ * the same text-align repeated a dozen times across four files), the common
+ * rules live here and each tab keeps only what is genuinely its own.
+ *
+ * Everything is scoped under .s3media-page so nothing leaks into the rest of
+ * the admin. Each tab's root element carries that class.
+ */
+
+/* --- alignment ----------------------------------------------------------- */
+
+/* Our pages are left-aligned, full stop. Without this every block inside
+   .properties inherits the theme's centring and has to override it.
+   Doubling .s3media-page raises these to 0-2-1 so they clear the theme's
+   FORM.properties UL / LI rules (0-2-2 for the UL pair); the plain
+   .s3media-page selectors that preceded this lost the cascade and left the
+   lists centred. Harmless on the elements the theme does not target. */
+.s3media-page.s3media-page,
+.s3media-page.s3media-page p,
+.s3media-page.s3media-page li,
+.s3media-page.s3media-page table,
+.s3media-page.s3media-page th,
+.s3media-page.s3media-page td,
+.s3media-intro {
+  text-align: left;
+}
+/* UL needs one more element than the theme's "FORM.properties UL" (0-2-2), so
+   it is matched via the form itself; the wrapper form on the Settings tab is a
+   descendant instead. */
+form.properties.s3media-page ul,
+.s3media-page form.properties ul {
+  text-align: left;
+}
+
+/* The core tabsheet is centred by the admin themes. It sits above our content,
+   so a centred strip over left-aligned pages reads as misaligned. */
+ul.tabsheet {
+  text-align: left;
+}
+
+/* --- form rows ----------------------------------------------------------- */
+
+/* Fixed-width label column, so fields line up down the page instead of taking
+   the theme's right-aligned half-width label.
+   The selector is deliberately as specific as the theme's own
+   "FORM.properties SPAN.property" (0-2-2): our pages carry .properties too, so
+   a shorter selector loses the cascade and the labels snap back to 50% wide
+   and right-aligned. text-align is restated for the same reason — the
+   alignment block below cannot outrank it either. */
+form.properties.s3media-page span.property,
+.s3media-page form.properties span.property {
+  float: left;
+  width: 180px;
+  text-align: left;
+}
+
+/* Field lists are plain rows, not bullets. */
+form.properties ul.s3media-fields,
+form.properties ul.s3media-fields li {
+  list-style: none;
+  padding-left: 0;
+}
+form.properties ul.s3media-fields li {
+  margin-bottom: 14px;
+}
+
+/* Introductory paragraph above a tab's fieldsets. Indented to line up with the
+   fieldset content below it rather than sitting flush against the page edge —
+   fieldsets carry the theme's own border and padding, which the bare paragraph
+   does not. */
+.s3media-intro {
+  margin: 0 0 14px;
+  padding-left: 12px;
+  max-width: 70ch;
+  opacity: .85;
+}
+
+/* --- listings ------------------------------------------------------------ */
+
+/* The bucket browser and the caddie are the same kind of table. */
+.s3media-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.s3media-table th,
+.s3media-table td {
+  padding: 5px 8px;
+  border-bottom: 1px solid rgba(128, 128, 128, .25);
+}
+
+/* --- status ------------------------------------------------------------- */
+
+/* Shared by every tab that reports per-row progress. Colours rather than
+   icons: they survive both the light and dark admin themes without a
+   theme-specific asset. */
+.s3media-status-ok   { color: #4caf50; }
+.s3media-status-err  { color: #e53935; }
+.s3media-status-warn { color: #f9a825; }
+
+/* Unsupported / ineligible rows stay readable but visibly inactive. */
+.s3media-muted {
+  opacity: .55;
+}
+
+/* --- breadcrumb ---------------------------------------------------------- */
+
+.s3media-breadcrumb {
+  margin: 10px 0;
+}
+
+/* --- help hints ---------------------------------------------------------- */
+
+/* Field help as a hover icon rather than small print under every label: the
+   list stays scannable and the explanation is one hover away. title= is
+   deliberate — the one tooltip that behaves the same on every admin theme —
+   and tabindex keeps it reachable from the keyboard. */
+.s3media-hint {
+  display: inline-block;
+  margin-left: 5px;
+  cursor: help;
+  opacity: .55;
+  text-decoration: none;
+}
+.s3media-hint:hover,
+.s3media-hint:focus {
+  opacity: 1;
+}
