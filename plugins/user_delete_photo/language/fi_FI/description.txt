@@ -1,0 +1,1 @@
+Käyttäjät voivat poistaa kuviaan (mahdollista kuvan sivulla)

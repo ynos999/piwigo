@@ -1,0 +1,1 @@
+Permite que os usuarios apaguem suas fotos (opção na página de fotos)

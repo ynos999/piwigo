@@ -1,0 +1,1 @@
+Umożliwia użytkownikom usuwanie swoich zdjęć (opcja na stronie ze zdjęciem)

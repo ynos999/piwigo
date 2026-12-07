@@ -1,0 +1,4 @@
+File automatically created from SVN or Git repository.
+
+URL: https://github.com/plegall/Piwigo-virtualize 
+Revision: b193d896ffeaadd4e956779518d875e623cb5b63 (Sat Jul 12 17:23:07 2025 +0200)

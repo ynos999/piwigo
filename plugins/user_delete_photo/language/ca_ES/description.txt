@@ -1,0 +1,1 @@
+Permet eliminar als usuaris  les seves fotos( opcions a la pàgina de la foto)

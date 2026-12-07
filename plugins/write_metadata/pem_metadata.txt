@@ -1,0 +1,4 @@
+File automatically created from SVN or Git repository.
+
+URL: https://github.com/plegall/Piwigo-write_metadata 
+Revision: c1dbecbeac64ea4f68e6cf78a3351151cf429306 (Wed Feb 12 14:27:48 2025 +0100)

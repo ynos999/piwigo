@@ -1,0 +1,1 @@
+Brukarar kan slette bileta sine (val på sida med bilete)

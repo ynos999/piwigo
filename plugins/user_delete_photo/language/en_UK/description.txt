@@ -1,0 +1,1 @@
+Users can delete their photos (option on the photo page)

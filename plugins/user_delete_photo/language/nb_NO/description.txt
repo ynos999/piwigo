@@ -1,0 +1,1 @@
+Brukere kan slette sine bilder (valg på bildesiden)

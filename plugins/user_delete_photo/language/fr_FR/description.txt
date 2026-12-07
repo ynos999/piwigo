@@ -1,0 +1,1 @@
+Les utilisateurs peuvent supprimer les photos qu'ils ont ajoutées. (option sur la page de visualisation de la photo)
